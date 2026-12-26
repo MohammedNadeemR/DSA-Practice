@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0015-3sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -61,4 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0050-powx-n) |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
