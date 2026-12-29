@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0136-single-number) |
@@ -90,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0075-sort-colors/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0054-spiral-matrix/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
