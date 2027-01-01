@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
+| [0240-search-a-2d-matrix-ii](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
+| [0240-search-a-2d-matrix-ii](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -107,4 +110,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 <!---LeetCode Topics End-->
