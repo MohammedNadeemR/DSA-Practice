@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0088-merge-sorted-array) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0242-valid-anagram/) | Easy |
 ## Two Pointers
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/MohammedNadeemR/DSA-Practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
